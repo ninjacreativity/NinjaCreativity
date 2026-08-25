@@ -43,7 +43,7 @@ A modern, responsive interface for chatting with local Ollama models—with stre
 
 A growing collection of full-stack demonstrations featuring responsive interfaces, admin dashboards, backend APIs and real-world business workflows.
 
-## Tools we Build With
+## Tools We Build With
 
 <div align="center">
 
