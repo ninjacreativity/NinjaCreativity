@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/ninja-creativity-github-banner.svg" alt="Ninja Creativity — Product engineering, AI SaaS, mobile apps and brand systems" width="100%" />
+  <img src="./assets/ninja-creativity-github-banner.png" alt="Ninja Creativity — Product engineering, AI SaaS, mobile apps and brand systems" width="100%" />
 </div>
 
 <div align="center">
