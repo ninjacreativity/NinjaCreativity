@@ -71,6 +71,6 @@ We care about the details people notice and the engineering they never have to t
 Have a product idea, an existing platform that needs a sharper experience, or a workflow ready for automation? [Start a conversation](https://ninjacreativity.com).
 
 <div align="center">
-  <sub>Designed and built with purpose by Ninja Creativity.</sub>
+  <sub>designed and built with purpose by Ninja Creativity.</sub>
 </div>
 
