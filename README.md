@@ -73,3 +73,14 @@ Have a product idea, an existing platform that needs a sharper experience, or a 
 <div align="center">
   <sub>designed and built with purpose by Ninja Creativity.</sub>
 </div>
+
+<br>
+
+<div align="center">
+  <a href="https://git.io/streak-stats">
+    <img
+      src="https://streak-stats.demolab.com?user=ninjacreativity&theme=github-dark"
+      alt="GitHub Streak"
+    />
+  </a>
+</div>
