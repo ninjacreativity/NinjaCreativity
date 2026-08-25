@@ -62,7 +62,7 @@ A growing collection of full-stack demonstrations featuring responsive interface
 
 ## How We Work
 
-> **Think clearly. Design intentionally. Build reliably.**
+> **Think Clearly. Design Intentionally. Build Reliably.**
 
 We care about the details people notice and the engineering they never have to think about: clean interfaces, responsive behavior, maintainable architecture, performance and secure foundations.
 
