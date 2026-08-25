@@ -15,17 +15,17 @@
 
 Ninja Creativity is a product design and development studio building polished SaaS platforms, AI-powered experiences, mobile apps and brand systems. We bring strategy, interface design and engineering together—so products feel coherent from the first click to the final release.
 
-### What we do
+### What We Do
 
-- **Product design** — research, user flows, wireframes, UI systems and interactive prototypes
-- **Web engineering** — fast, scalable SaaS products, dashboards, portals and APIs
-- **Mobile & desktop apps** — focused experiences for iOS, Android and macOS
-- **AI & automation** — practical AI features, assistants and workflow automation
-- **Brand systems** — identity, visual language and launch-ready digital assets
+- **Product Design** — research, user flows, wireframes, UI systems and interactive prototypes
+- **Web Engineering** — fast, scalable SaaS products, dashboards, portals and APIs
+- **Mobile & Desktop apps** — focused experiences for iOS, Android and macOS
+- **AI & Automation** — practical AI features, assistants and workflow automation
+- **Brand Systems** — identity, visual language and launch-ready digital assets
 
-## Featured products
+## Featured Products
 
-| Product | What it does | Explore |
+| Product | What it Does | Explore |
 | --- | --- | :---: |
 | **Visitorly** | A unified website intelligence workspace bringing traffic, search, session behavior and paid-ad signals into one clear view. | [Visit ↗](https://www.visitorly.io) |
 | **EduGenie** | An AI-powered learning platform designed to make studying more personalized, intelligent and interactive. | [Visit ↗](https://www.theedugenie.com) |
@@ -33,7 +33,7 @@ Ninja Creativity is a product design and development studio building polished Sa
 | **Inspectra** | A focused website auditing experience that turns technical findings into clearer next steps. | [Visit ↗](https://inspectra-tan.vercel.app) |
 | **Barreto Bot** | An AI chatbot platform for giving websites a smarter, more helpful conversational layer. | [Visit ↗](https://barreto.bot) |
 
-## Open-source highlights
+## Open-Source Highlights
 
 ### [Ollama Web](https://github.com/ninjacreativity/Ollama_Web)
 
@@ -43,7 +43,7 @@ A modern, responsive interface for chatting with local Ollama models—with stre
 
 A growing collection of full-stack demonstrations featuring responsive interfaces, admin dashboards, backend APIs and real-world business workflows.
 
-## Tools we build with
+## Tools we Build With
 
 <div align="center">
 
@@ -60,7 +60,7 @@ A growing collection of full-stack demonstrations featuring responsive interface
 
 </div>
 
-## How we work
+## How We Work
 
 > **Think clearly. Design intentionally. Build reliably.**
 
