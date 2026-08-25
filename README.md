@@ -27,11 +27,11 @@ Ninja Creativity is a product design and development studio building polished Sa
 
 | Product | What it Does | Explore |
 | --- | --- | :---: |
-| **Visitorly** | A unified website intelligence workspace bringing traffic, search, session behavior and paid-ad signals into one clear view. | [Visit ↗](https://www.visitorly.io) |
+| **Visitorly** | A unified website intelligence workspace bringing traffic, search, session behavior and paid-ad signals into one clear view. | [Visit ↗](https://) |
 | **EduGenie** | An AI-powered learning platform designed to make studying more personalized, intelligent and interactive. | [Visit ↗](https://www.theedugenie.com) |
 | **widgetOS** | A privacy-first collection of native macOS widgets, menu-bar utilities and focused desktop apps. | [Visit ↗](https://widgetos.store) |
-| **Inspectra** | A focused website auditing experience that turns technical findings into clearer next steps. | [Visit ↗](https://inspectra-tan.vercel.app) |
-| **Barreto Bot** | An AI chatbot platform for giving websites a smarter, more helpful conversational layer. | [Visit ↗](https://barreto.bot) |
+| **Inspectra** | A focused website auditing experience that turns technical findings into clearer next steps. | [Visit ↗]() |
+| **Barreto Bot** | An AI chatbot platform for giving websites a smarter, more helpful conversational layer. | [Visit ↗](https://) |
 
 ## Open-Source Highlights
 
