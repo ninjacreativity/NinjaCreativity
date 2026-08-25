@@ -74,3 +74,4 @@ Have a product idea, an existing platform that needs a sharper experience, or a 
   <sub>designed and built with purpose by Ninja Creativity.</sub>
 </div>
 
+[![GitHub Streak](https://streak-stats.demolab.com?user=ninjacreativity&theme=github-dark)](https://git.io/streak-stats)
